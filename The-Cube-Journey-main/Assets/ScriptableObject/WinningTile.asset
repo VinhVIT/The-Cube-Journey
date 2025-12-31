@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a9692e3aecb08949b7532e829dd3331, type: 3}
+  m_Name: WinningTile
+  m_EditorClassIdentifier: 
+  tile: {fileID: 11400000, guid: 37c29987310337c4ca8c6d9fa6f74684, type: 2}
+  id: WinningTile
+  Icon: {fileID: -9204583329839238041, guid: 9769490460b4e094288683f376b67b1c, type: 3}
